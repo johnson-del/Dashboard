@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Johnson Onchieku — Personal Workspace</title>
+  <link href="style.css" rel="stylesheet">
+</head>
+<body>
+
+<!-- BACKDROP OVERLAY -->
+<div class="sidebar-backdrop" id="sidebarBackdrop" aria-hidden="true"></div>
+
+<!--SIDEBAR-->
+<aside class="sidebar" id="sidebar" aria-hidden="true">
+
+  <div class="sidebar-header-row">
+    <div class="sidebar-logo">
+      <div class="logo-box"><img src="assets/me.png" with="px" height="35px" > </div>
+      <div class="logo-info">
+        <div class="name">Johnson Onchieku</div>
+        <div class="role">Software engineer</div>
+      </div>
+    </div>
+    <button class="sidebar-close" id="sidebarClose" aria-label="Close menu">&times;</button>
+  </div>
+
+  <div class="sidebar-label">Directory</div>
+  <ul class="nav-list">
+    <li>
+      <a href="#" class="active" onclick="setActive(event, this)">
+      <svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+        Overview
+      </a>
+    </li>
+    <li>
+      <a href="#" onclick="setActive(event, this)">
+        <svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+        Portfolio
+      </a>
+    </li>
+    <li>
+      <a href="assets/mycv.pdf" >
+        <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+        CV / Résumé
+      </a>
+    </li>
+    <li>
+      <a href="+254757462178" >
+        <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        Contact
+      </a>
+    </li>
+  </ul>
+
+  <div class="sidebar-label">Elsewhere</div>
+  <ul class="elsewhere-list">
+    <li><a href="www.linkedin.com/in/johnson-onchieku-12b855341" target="_blank">LinkedIn <span>↗</span></a></li>
+    <li><a href="https://github.com/johnson-del" target="_blank">GitHub <span>↗</span></a></li>
+  </ul>
+
+  <div class="sidebar-footer">
+    <div class="open-badge">Open to good projects</div>
+    <div class="green-dot"></div>
+    <p>Based in Kenya.<br>Collaborating everywhere.</p>
+  </div>
+
+</aside>
+
+<!--MAIN-->
+<main class="main">
+
+  <!-- Top bar with Hamburger + Breadcrumb -->
+  <div class="top-bar">
+    <button class="hamburger-btn" id="hamburgerBtn" aria-label="Open menu" aria-expanded="false" aria-controls="sidebar">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <div class="breadcrumb">Personal Workspace / Overview</div>
+  </div>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-tag">Designer. Thinker. Collaborator.</div>
+    <div class="hero-top">
+      <h1>Hello, I'm Johnson Onchieku.</h1>
+      <div class="hero-right">
+        <a href="mailto:johnsononchieku161@gmail.com" class="btn-talk">
+          Let's talk <span class="arrow">↗</span>
+        </a>
+        <div class="hero-email">johnsononchieku161@gmail.com</div>
+      </div>
+    </div>
+    <p class="hero-desc">
+      Junior Software Developer turning complex problems into simple and easy to understand solution.<br>
+      Here's where to find my work, my background, and me.
+    </p>
+  </section>
+
+  <!-- ── Explore My Work ── -->
+  <div class="section-header">
+    <h2>Explore my work</h2>
+    <span class="sub">A closer look at what I do, and how I got here.</span>
+  </div>
+
+  <div class="work-grid">
+
+    <!-- Left: Portfolio card -->
+    <div class="work-card-left">
+      <div>
+        <div class="work-label">
+          <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+          Selected Work
+        </div>
+        <h3>The portfolio</h3>
+        <p>Digital products, considered systems, and the thinking behind them.</p>
+      </div>
+      <a href="#" class="work-link">Explore portfolio ↗</a>
+    </div>
+
+    <!-- Middle: Photo -->
+    <div style="overflow:hidden; background:#c8b89a; min-height:200px;">
+      <!-- Placeholder image representing design/laptop work -->
+      <svg width="100%" height="100%" viewBox="0 0 180 220" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+        <rect width="180" height="220" fill="#c8b89a"/>
+        <!-- Desk surface -->
+        <rect x="0" y="110" width="180" height="110" fill="#b8a080"/>
+        <!-- Laptop body -->
+        <rect x="30" y="70" width="110" height="72" rx="4" fill="#2a2a2a"/>
+        <rect x="34" y="74" width="102" height="62" rx="2" fill="#1a6aff" opacity="0.7"/>
+        <!-- Laptop wireframe content -->
+        <rect x="40" y="80" width="45" height="6" rx="2" fill="#fff" opacity="0.5"/>
+        <rect x="40" y="90" width="30" height="4" rx="1" fill="#fff" opacity="0.3"/>
+        <rect x="40" y="98" width="90" height="30" rx="2" fill="#fff" opacity="0.1"/>
+        <!-- Laptop base -->
+        <rect x="20" y="142" width="130" height="6" rx="2" fill="#222"/>
+        <!-- Notebook -->
+        <rect x="100" y="140" width="60" height="50" rx="2" fill="#f5f0e8" transform="rotate(-8 100 140)"/>
+        <line x1="105" y1="152" x2="150" y2="148" stroke="#aaa" stroke-width="1" opacity="0.5"/>
+        <line x1="104" y1="158" x2="149" y2="154" stroke="#aaa" stroke-width="1" opacity="0.5"/>
+        <line x1="103" y1="164" x2="148" y2="160" stroke="#3b4fc8" stroke-width="1.5" opacity="0.6"/>
+        <!-- Pen -->
+        <rect x="88" y="155" width="4" height="40" rx="2" fill="#222" transform="rotate(-20 88 155)"/>
+        <rect x="88" y="192" width="4" height="6" rx="1" fill="#c0392b" transform="rotate(-20 88 155)"/>
+        <!-- Blue squares (design elements) -->
+        <rect x="22" y="150" width="14" height="14" rx="2" fill="#3b4fc8" opacity="0.7"/>
+        <rect x="40" y="160" width="10" height="10" rx="1" fill="#3b4fc8" opacity="0.5"/>
+        <rect x="12" y="168" width="8" height="8" rx="1" fill="#3b4fc8" opacity="0.4"/>
+      </svg>
+    </div>
+
+    <!-- Right: CV card -->
+    <div class="work-card-right">
+      <div>
+        <div class="card-top">
+          <div class="exp-label">Experience &amp; Background</div>
+          <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+        </div>
+        <h3>CV / Resume</h3>
+        <p>My experience, skills, and education.<br>The full story, in a handy document.</p>
+      </div>
+      <div>
+        <a href="assets/mycv.pdf" class="btn-download" onclick="handleDownload(event)">
+          Download resume ⬇
+        </a>
+        <div class="pdf-note">PDF </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Find Me Elsewhere-->
+  <div class="section-header">
+    <h2>Find me elsewhere</h2>
+    <span class="sub">A few more ways to connect.</span>
+  </div>
+
+  <div class="elsewhere-grid">
+
+    <div class="elsewhere-card">
+      <div class="ec-top">
+        <div class="ec-title">
+          <svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          LinkedIn
+        </div>
+        <a href="www.linkedin.com/in/johnson-onchieku-12b855341" target="_blank" class="ec-arrow">↗</a>
+      </div>
+      <p class="ec-desc">My professional story and conversations.</p>
+      <a href="www.linkedin.com/in/johnson-onchieku-12b855341" target="_blank" class="ec-link">linkedin.com/in/johnsononchieku</a>
+    </div>
+
+    <div class="elsewhere-card">
+      <div class="ec-top">
+        <div class="ec-title">
+          <svg viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+          GitHub
+        </div>
+        <a href="https://github.com/johnson-del" target="_blank" class="ec-arrow">↗</a>
+      </div>
+      <p class="ec-desc">Side projects, experiments, and open source.</p>
+      <a href="https://github.com/johnson-del" target="_blank" class="ec-link">github.Johnson-del</a>
+    </div>
+
+    <div class="elsewhere-card">
+      <div class="ec-top">
+        <div class="ec-title">
+          <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          Email me
+        </div>
+        <a href="mailto:johnsononchieku161@gmail.com" class="ec-arrow">↗</a>
+      </div>
+      <p class="ec-desc">A project, an opportunity, or just a hello.</p>
+      <a href="mailto:johnsononchieku161@gmail.com" class="ec-link">johnsononchieku161@gmail.com</a>
+    </div>
+
+  </div>
+
+  <!-- A little more context -->
+  <div class="context-grid">
+
+    <div>
+      <h2>A little more context</h2>
+      <p>I connect strategy, design and technology to make useful things feel intuitive.</p>
+    </div>
+
+    <div class="context-col">
+      <div class="context-col-label">Currently</div>
+      <h3>A Student and Junior Software Engineer</h3>
+      <p>Eldoret, KE · Remote friendly</p>
+    </div>
+
+    <div class="context-col">
+      <div class="context-col-label">What I Bring</div>
+      <h3>Product Quality. Thoughtful execution.</h3>
+      <div class="tags">Software Dev &nbsp;/&nbsp; Website &nbsp;/&nbsp; Designer</div>
+    </div>
+
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 . Johnson Onchieku</p>
+  </footer>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
